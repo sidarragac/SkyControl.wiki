@@ -9,7 +9,7 @@ Our team consists of:
 - Mateo Pineda Álvarez
 
 ---
-# 🔗 Relevant Links
+# 🔗 Links
 - [Deliverable 1](https://github.com/sidarragac/SkyControl/wiki/Deliverable-1) - The artifacts of the deliverable 1 including team logo, verbal model, class diagram, and architecture diagram.
 - [Style guide](https://github.com/sidarragac/SkyControl/wiki/Style-Guide)
 - [Programming rules](https://github.com/sidarragac/SkyControl/wiki/Programming-Rules)
