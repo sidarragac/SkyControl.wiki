@@ -1,14 +1,12 @@
 # ✈️ Welcome to the SkyControl wiki!
 SkyControl is a web application focused on collecting and presenting reliable data about aircraft, airlines, and aircraft manufacturers. We provide highly accurate and relevant statistics about the aviation industry.
 
----
 # 👥 The Team
 Our team consists of:
 - Santiago Idárraga Ceballos
 - Juan José Jara Calle
 - Mateo Pineda Álvarez
 
----
 # 🔗 Links
 - [Deliverable 1](https://github.com/sidarragac/SkyControl/wiki/Deliverable-1) - The artifacts of the deliverable 1 including team logo, verbal model, class diagram, and architecture diagram.
 - [Style guide](https://github.com/sidarragac/SkyControl/wiki/Style-Guide)
