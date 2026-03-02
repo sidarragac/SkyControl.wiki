@@ -8,6 +8,7 @@ This project aims to create a dashboard centered on aircraft, the airlines they 
 ---
 
 # Class Diagram
+![DiagramaClasesSkyControl](https://github.com/user-attachments/assets/7c4466f3-0d41-4217-95d0-411a2978a01b)
 
 ---
 
