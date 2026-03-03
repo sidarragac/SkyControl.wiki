@@ -1,4 +1,7 @@
 # General Rules
+### Case
+- Files should be named in pascal case unless specified by other rules in this document.
+- Variables and functions use camel case.
 ### Imports
 - External imports go first.
 - Internal imports go after the external imports.
@@ -31,10 +34,19 @@
 # Views
 - Define every view as a Single File Component.
 - The structure of the view files is: script -> template -> style.
-- Refs in the script section go below the imports.
+- Comment each section in the script tag.
+- The section order in the script tag is:
+  - External libraries
+  - Internal libraries
+  - Non-reactive variables
+  - Reactive variables
+  - Selectors
+  - Functions
+  - Watchers
 - Do not define reusable code inside a view. Use a util for this instead.
 - Do not call a store from a view.
 - Use the layout in App.vue except for views that do not require the elements of this layout.
+- The parameters of a watcher should use the prefix "old" and "new" + the name of the variable being watched (using camel case).
 
 # Components
-- Reusable blocks of UI should be converted into components.
+- Put the "Component" suffix to all the component files.
