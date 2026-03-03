@@ -18,6 +18,9 @@
 - Name the seeder files using camel case.
 ### File headers
 - Write your name in the header of every file you modify as an authorship validation.
+- Exports will not use the "default" keyword.
+### Functions
+- Static functions will not contain the keyword "public" in their definition.
 
 # Routes
 - Associate a view to each route.
