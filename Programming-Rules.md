@@ -41,6 +41,8 @@
 - The section order in the script tag is:
   - External libraries
   - Internal libraries
+  - Props
+  - Emits
   - Non-reactive variables
   - Reactive variables
   - Selectors
