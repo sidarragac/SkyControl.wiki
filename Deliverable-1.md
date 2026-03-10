@@ -8,4 +8,4 @@ This project aims to create a dashboard centered on aircraft, the airlines they 
 ![DiagramaClases-V2 drawio](https://github.com/user-attachments/assets/32cebef5-62d2-4227-9d60-50128f91831f)
 
 # Architecture Diagram
-![Architecture Diagram](https://github.com/user-attachments/assets/50a202ea-64dc-4ff3-b73f-08b37c5c6c67)
+![Architecture Diagram](https://github.com/user-attachments/assets/b0e6e8b6-1f8b-4744-9cff-f4f7a4f9026e)
