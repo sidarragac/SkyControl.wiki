@@ -9,6 +9,6 @@ Our team consists of:
 
 # 🔗 Links
 - [Deliverable 1](https://github.com/sidarragac/SkyControl/wiki/Deliverable-1) - The artifacts of the deliverable 1 including team logo, verbal model, class diagram, and architecture diagram.
-- [Style guide](https://github.com/sidarragac/SkyControl/wiki/Style-Guide)
-- [Programming rules](https://github.com/sidarragac/SkyControl/wiki/Programming-Rules)
+- [Style guide](https://github.com/sidarragac/SkyControl/wiki/Frontend-Style-Guide)
+- [Programming rules](https://github.com/sidarragac/SkyControl/wiki/Frontend-Programming-Rules)
 - [Screenshots](https://github.com/sidarragac/SkyControl/wiki/Screenshots)
