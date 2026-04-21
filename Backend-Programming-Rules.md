@@ -1,13 +1,7 @@
 # General Rules
 ### Case and Naming
-- Feature folders use plural names and group files by domain (aircrafts, airlines, users, manufacturers, auth).
-- File names use kebab-case with NestJS suffixes:
-	- *.controller.ts
-	- *.service.ts
-	- *.module.ts
-	- create-*.dto.ts
-	- update-*.dto.ts
-	- *.entity.ts
+- Folders in the src/ path use plural names and group files by domain (aircrafts, airlines, users, manufacturers, auth).
+- DTO file names use kebab-case with NestJS suffixes.
 - Classes, interfaces, and type aliases use PascalCase.
 - Variables and functions use camelCase.
 
@@ -26,12 +20,8 @@
 - Put reusable domain unions and aliases in src/types.
 - Put shared interfaces in src/interfaces.
 
-### File Headers and Exports
-- Keep an authorship header when the file already uses one (for example: Developed by ...).
-- Do not use default exports.
-
 ## Project Structure
-- Follow a feature-based module structure.
+- Follow a feature-based module structure (based on the classes of the class diagram).
 - Each feature should contain:
 	- module
 	- controller
@@ -39,11 +29,10 @@
 	- dto
 	- entities
 - Register feature modules in AppModule.
-- Keep cross-feature dependencies at module/service level.
 
 ## Bootstrap and Global Config
 - Keep the global API prefix as api.
-- Configure CORS explicitly with allowed frontend origins.
+- Configure CORS explicitly with allowed IP origins.
 - Use ValidationPipe globally with:
 	- whitelist: true
 	- forbidNonWhitelisted: true
@@ -70,7 +59,6 @@
 - Validate DTO fields with class-validator decorators.
 - Use class-transformer @Type for runtime conversion (for example Date and Number).
 - Keep update DTOs as PartialType(createDto).
-- Keep DTOs focused on API payload shape, not persistence logic.
 
 ## Entities and Persistence
 - Use TypeORM decorators for all entities and columns.
@@ -83,16 +71,11 @@
 - Keep auth behavior inside the auth module (controller, service, guard, constants, DTOs).
 - Use JWT via JwtModule and JwtService.
 - Keep token extraction in guard helpers (Bearer token from Authorization header).
-- Attach validated JWT payload to request.user in the guard.
+- Attach validated JWT payload to request user in the guard.
 - Keep protected routes behind AuthGuard.
 
 ## Error Handling
 - Prefer framework exceptions over manual error responses.
 - Use clear and domain-specific error messages.
 - Fail fast on invalid references (for example missing related entities).
-
-## Formatting and Tooling
-- Follow ESLint + Prettier rules configured in the backend project.
-- Keep single quotes and trailing commas according to Prettier config.
-- Keep imports and declarations readable and consistent across modules.
 
